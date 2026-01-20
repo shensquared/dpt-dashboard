@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Generated files
+weight_history.json
+dashboard.png
+
+# Personal config (if you add one)
+config.local.py
+
+# Personal flashcard progress (user-specific SRS state)
+# Note: Sample decks are committed, but users should back up their modified versions
+flashcards/*.json.backup
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
