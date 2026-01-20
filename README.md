@@ -1,6 +1,8 @@
 # DPT Dashboard
 
-E-ink side monitor for Sony DPT-CP1 tablet. Displays calendar, weather, reminders, and custom data on a low-power e-ink display.
+Repurpose Sony DPT-CP1 e-reader as a monitor sidekick. Displays calendar, weather, reminders, flashcards, and custom data on a low-power e-ink display.
+
+![DPT Dashboard Screenshot](screenshot.png)
 
 ## Features
 
@@ -153,8 +155,10 @@ Logs:
 
 The dashboard is divided into three sections:
 - **Top**: Today's calendar events (left) and weather with indoor stats (right)
-- **Middle**: macOS Reminders (left) and optional Health/HA data (right)
+- **Middle**: macOS Reminders (left) and optional Health/HA data or flashcard word of the day (right)
 - **Bottom**: Monthly calendar with today highlighted
+
+*Note: The screenshot shows the flashcard version - you can configure which data appears in the right panel.*
 
 ## Flashcard System
 
